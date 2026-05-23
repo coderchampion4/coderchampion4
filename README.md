@@ -1,13 +1,13 @@
 # 💫 About Me:
-🔭 I’m currently working on full-stack applications, analytics dashboards, fraud detection systems, and AI-powered tools focused on solving real-world business problems through data and scalable backend systems.
+🔭 I’m currently working on full-stack applications, analytics dashboards, fraud detection systems, and AI-powered tools focused on solving real-world business problems through scalable backend systems and data-driven engineering.
 
-👯 I’m looking to collaborate on open-source projects related to backend engineering, business intelligence, browser extensions, analytics platforms, and developer productivity tools.
+👯 I’m looking to collaborate on open-source projects related to backend engineering, analytics platforms, browser extensions, fintech systems, and developer productivity tools.
 
-🤝 I’m looking for help with system design, scalable backend architecture, cloud deployment, and production-level engineering workflows.
+🤝 I’m looking for help with system design, cloud deployment, scalable backend architecture, and production-level engineering workflows.
 
-🌱 I’m currently learning advanced DSA, system design fundamentals, REST API architecture, database optimization, ETL pipelines, and business analytics.
+🌱 I’m currently learning advanced DSA, system design fundamentals, REST API architecture, ETL pipelines, database optimization, and financial analytics.
 
-💡 I enjoy combining software engineering with data-driven decision making — from building APIs and automation workflows to designing dashboards and extracting actionable insights from data.
+💡 I enjoy combining software engineering with business analytics — from building APIs and automation workflows to designing dashboards and extracting actionable insights from data.
 
 ⚡ Fun fact: I optimize everything twice — once for correctness and once for performance 🚀
 
@@ -38,6 +38,7 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
 
 ### 🤖 AI / ML
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
@@ -53,22 +54,33 @@
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7)
 
 # 📈 Areas of Interest
-- Business Analytics
 - Backend Development
-- Full Stack Engineering
-- Data Visualization
-- Fraud Detection Systems
-- ETL & Data Pipelines
+- Financial Analytics
 - Business Intelligence
-- System Design
+- ETL & Data Pipelines
+- Data Visualization
+- Full Stack Engineering
+- Fraud Detection Systems
+- Securities-Based Lending Analytics
+- Risk Modeling & Credit Analytics
 - AI-powered Applications
 - Problem Solving & DSA
 
 # 🚀 Featured Projects
+
+### 🔹 Securities-Based Lending — Credit & Collateral Valuation Model
+- Built an end-to-end Python analytics system simulating real-world Securities Based Lending (SBL) underwriting workflows
+- Implemented collateral valuation logic using asset-class haircuts and concentration penalty rules
+- Developed a 4-factor creditworthiness scoring engine across portfolio size, diversification, asset quality, and liquidity
+- Calculated LTV-based credit lines, maintenance margins, and margin call risk classifications
+- Generated multi-sheet Excel reports and queryable SQLite databases for analytics and reporting
+- Technologies: Python, Pandas, NumPy, SQLite, SQL, openpyxl, Tableau
+
 ### 🔹 Enterprise Loan & Transaction Analytics Platform
 - Built SQL ETL pipelines and Tableau dashboards for financial risk analytics
 - Performed root cause analysis and portfolio performance tracking
 - Designed audit-ready validation framework for reporting accuracy
+- Created KPI dashboards for delinquency rates, exposure analysis, and portfolio monitoring
 
 ### 🔹 PrivacyGuard
 - Full-stack privacy dashboard + Chrome extension
@@ -79,6 +91,7 @@
 - ML-powered fraud detection web application
 - Backend-integrated prediction engine with real-time form analysis
 - Focused on transaction security and anomaly detection
+- Built using Python, Flask/Node.js, Machine Learning, and frontend integration
 
 ### 🔹 AI Summarizer & Rephraser
 - AI-powered summarization tool with inline text selection
@@ -93,13 +106,15 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=coderchampion4&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 # 🏆 Achievements & Focus
-- Solved DSA and algorithmic problem-solving challenges consistently
-- Built multiple full-stack and analytics-based real-world projects
-- Experience with dashboards, ETL pipelines, automation workflows, and business analytics
-- Strong interest in scalable backend systems and data-driven engineering
+- Built multiple full-stack, analytics, and financial engineering projects
+- Strong focus on backend systems, data pipelines, and scalable architectures
+- Experience with BI dashboards, ETL workflows, automation systems, and analytics reporting
+- Consistently practicing Data Structures & Algorithms and problem-solving
+- Interested in fintech engineering, risk analytics, and data-driven product development
 
 # 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashmit-goel-8ab850299)
+
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)](https://github.com/coderchampion4)
 
 ---
