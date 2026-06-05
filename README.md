@@ -1,16 +1,16 @@
 # 💫 About Me:
-🔭 I’m currently working on full-stack applications, analytics dashboards, fraud detection systems, and AI-powered tools focused on solving real-world business problems through scalable backend systems and data-driven engineering.
 
-👯 I’m looking to collaborate on open-source projects related to backend engineering, analytics platforms, browser extensions, fintech systems, and developer productivity tools.
+🔭 I’m currently building analytics platforms, financial modelling systems, supply chain optimisation solutions, and full-stack applications that combine software engineering with business impact.
 
-🤝 I’m looking for help with system design, cloud deployment, scalable backend architecture, and production-level engineering workflows.
+👯 I’m looking to collaborate on analytics engineering, backend development, business intelligence, fintech, and supply chain optimisation projects.
 
-🌱 I’m currently learning advanced DSA, system design fundamentals, REST API architecture, ETL pipelines, database optimization, and financial analytics.
+🤝 I’m looking for help with scalable system design, cloud deployment, advanced backend architecture, and production-grade data engineering.
 
-💡 I enjoy combining software engineering with business analytics — from building APIs and automation workflows to designing dashboards and extracting actionable insights from data.
+🌱 I’m currently learning advanced DSA, system design, analytics engineering, forecasting techniques, and large-scale data processing.
+
+💡 I enjoy transforming complex business problems into data-driven solutions through analytics, automation, dashboards, and software systems.
 
 ⚡ Fun fact: I optimize everything twice — once for correctness and once for performance 🚀
-
 
 # 💻 Tech Stack:
 
@@ -54,49 +54,69 @@
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7)
 
 # 📈 Areas of Interest
-- Backend Development
+
+- Business Analytics
 - Financial Analytics
+- Risk & Credit Analytics
+- Supply Chain Analytics
 - Business Intelligence
+- Data Engineering
 - ETL & Data Pipelines
-- Data Visualization
+- Backend Development
 - Full Stack Engineering
-- Fraud Detection Systems
-- Securities-Based Lending Analytics
-- Risk Modeling & Credit Analytics
+- Forecasting & Optimization
+- Data Visualization
+- System Design
 - AI-powered Applications
 - Problem Solving & DSA
 
 # 🚀 Featured Projects
 
 ### 🔹 Securities-Based Lending — Credit & Collateral Valuation Model
-- Built an end-to-end Python analytics system simulating real-world Securities Based Lending (SBL) underwriting workflows
-- Implemented collateral valuation logic using asset-class haircuts and concentration penalty rules
+- Built an end-to-end credit underwriting and collateral valuation system simulating Securities-Based Lending (SBL) operations
+- Implemented asset-class haircut methodology, concentration penalties, LTV calculations, and margin-call monitoring
 - Developed a 4-factor creditworthiness scoring engine across portfolio size, diversification, asset quality, and liquidity
-- Calculated LTV-based credit lines, maintenance margins, and margin call risk classifications
-- Generated multi-sheet Excel reports and queryable SQLite databases for analytics and reporting
-- Technologies: Python, Pandas, NumPy, SQLite, SQL, openpyxl, Tableau
+- Generated multi-sheet Excel reports and queryable SQLite databases for portfolio and risk analysis
+- Technologies: Python, Pandas, NumPy, SQL, SQLite, openpyxl, Tableau
 
 ### 🔹 Enterprise Loan & Transaction Analytics Platform
-- Built SQL ETL pipelines and Tableau dashboards for financial risk analytics
-- Performed root cause analysis and portfolio performance tracking
-- Designed audit-ready validation framework for reporting accuracy
-- Created KPI dashboards for delinquency rates, exposure analysis, and portfolio monitoring
+- Architected a SQL-based ETL pipeline and analytics framework for large-scale financial transaction and loan datasets
+- Built Tableau KPI dashboards tracking delinquency rates, risk exposure, portfolio performance, and operational metrics
+- Performed hypothesis-driven root cause analysis to identify anomalies and uncover actionable business insights
+- Designed a multi-source data validation framework achieving near-zero reporting discrepancies
+- Delivered audit-ready reporting and executive dashboards for risk and operations stakeholders
+- Technologies: SQL, Tableau, Python, Pandas, Risk Analytics, ETL Pipelines
+
+### 🔹 Supply Chain Network & Operations Analytics
+- Conducted hypothesis-driven supply chain network optimisation for a 6-FC, 12-region distribution network
+- Applied Haversine distance modelling and transportation cost optimisation to identify routing inefficiencies
+- Performed K-Means regional demand segmentation and ANOVA-based capacity utilisation analysis
+- Produced C-suite recommendations delivering 81.5% average transportation cost savings opportunity
+- Technologies: Python, Pandas, NumPy, SQL, Scikit-learn, Power BI, SciPy
+
+### 🔹 E-Commerce Fulfilment & Supply Chain Analytics Platform
+- Built an end-to-end ETL and analytics platform processing 100,000 e-commerce orders
+- Evaluated fulfilment centre performance, carrier effectiveness, order defect rates, and delivery KPIs
+- Developed regression models identifying key drivers of late deliveries (R² = 0.684)
+- Applied ANOVA testing to identify statistically significant network bottlenecks
+- Technologies: Python, SQL, Pandas, Scikit-learn, SciPy, Power BI
+
+### 🔹 S&OP Demand Forecasting & Inventory Optimisation Engine
+- Built an automated Sales & Operations Planning framework across 60 SKUs and 5 product categories
+- Implemented demand forecasting using Moving Average, Exponential Smoothing, and Linear Regression
+- Designed inventory optimisation algorithms for Safety Stock, Reorder Point, and EOQ calculations
+- Reduced planning effort from hours of manual work to a fully automated forecasting workflow
+- Technologies: Python, Pandas, SQL, Scikit-learn, Power BI
 
 ### 🔹 PrivacyGuard
-- Full-stack privacy dashboard + Chrome extension
-- Features include permission tracking, cookie monitoring, fingerprint detection, and AI summarization
-- Built using React, TailwindCSS, Node.js, and Chrome APIs
-
-### 🔹 UPI Fraud Detection System
-- ML-powered fraud detection web application
-- Backend-integrated prediction engine with real-time form analysis
-- Focused on transaction security and anomaly detection
-- Built using Python, Flask/Node.js, Machine Learning, and frontend integration
+- Full-stack privacy dashboard and Chrome extension
+- Features include permission tracking, cookie monitoring, fingerprint detection, and privacy analytics
+- Built using React, TailwindCSS, Node.js, Express.js, and Chrome APIs
 
 ### 🔹 AI Summarizer & Rephraser
-- AI-powered summarization tool with inline text selection
-- Includes browser extension support, tooltip summaries, history tracking, and dark mode
-- Built using LLM APIs, React, and Node.js
+- AI-powered browser extension and web application
+- Supports text summarization, rephrasing, inline tooltips, pinned summaries, and history tracking
+- Built using React, Node.js, REST APIs, and LLM integrations
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=coderchampion4&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
@@ -106,12 +126,14 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=coderchampion4&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 # 🏆 Achievements & Focus
-- Built multiple full-stack, analytics, and financial engineering projects
-- Strong focus on backend systems, data pipelines, and scalable architectures
-- Experience with BI dashboards, ETL workflows, automation systems, and analytics reporting
-- Consistently practicing Data Structures & Algorithms and problem-solving
-- Interested in fintech engineering, risk analytics, and data-driven product development
 
+- Built 7+ end-to-end analytics, financial modelling, and software engineering projects
+- Experience designing ETL pipelines, KPI frameworks, dashboards, and executive reporting systems
+- Strong background in SQL, Python, Power BI, Tableau, and business analytics
+- Hands-on experience with forecasting, supply chain optimisation, risk analytics, and credit modelling
+- Built full-stack applications, browser extensions, and backend APIs
+- Consistently practicing Data Structures & Algorithms and problem-solving
+- Interested in Business Analytics, Consulting, FinTech, Supply Chain Analytics, and Backend Engineering
 # 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashmit-goel-8ab850299)
 
